@@ -1,0 +1,6 @@
+C:\work\Launcher\PersistLauncher.App\obj\Release\net8.0-windows\win-x64\PersistLauncher.App.csproj.AssemblyReference.cache
+C:\work\Launcher\PersistLauncher.App\obj\Release\net8.0-windows\win-x64\Views\DashboardView.g.cs
+C:\work\Launcher\PersistLauncher.App\obj\Release\net8.0-windows\win-x64\App.g.cs
+C:\work\Launcher\PersistLauncher.App\obj\Release\net8.0-windows\win-x64\GeneratedInternalTypeHelper.g.cs
+C:\work\Launcher\PersistLauncher.App\obj\Release\net8.0-windows\win-x64\PersistLauncher_MarkupCompile.cache
+C:\work\Launcher\PersistLauncher.App\obj\Release\net8.0-windows\win-x64\PersistLauncher_MarkupCompile.lref

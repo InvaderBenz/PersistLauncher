@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <AssemblyName>PersistLauncher</AssemblyName>
+    <RootNamespace>PersistLauncher</RootNamespace>
+
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Polly" Version="8.5.0" />
+    <PackageReference Include="Velopack" Version="0.0.1298" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Assets\background.jpg" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\discord.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\x.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\\cipsoft.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\\persist_logo.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

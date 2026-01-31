@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>PersistLauncher UI Mockup</title>
+  <style>
+    :root{
+      --glass: rgba(0,0,0,.45);
+      --glass2: rgba(0,0,0,.25);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.70);
+      --stroke: rgba(255,255,255,.18);
+    }
+    *{ box-sizing:border-box; }
+    body{
+      margin:0; height:100vh;
+      display:grid; place-items:center;
+      background:#000;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      color:var(--text);
+    }
+    .window{
+      width:min(1040px, 92vw);
+      height:min(600px, 88vh);
+      border-radius:18px;
+      overflow:hidden;
+      border:1px solid var(--stroke);
+      box-shadow: 0 18px 60px rgba(0,0,0,.55);
+      background:
+        linear-gradient(180deg, rgba(0,0,0,.12), rgba(0,0,0,.62)),
+        url("background.jpg") center/cover no-repeat;
+    }
+    .content{ padding:22px; height:100%; display:grid; grid-template-rows:auto 1fr auto; gap:18px; }
+    header{ display:flex; align-items:flex-end; justify-content:space-between; }
+    .title{ font-size:28px; font-weight:700; }
+    .version{ font-size:13px; color:var(--muted); }
+    .main{ display:grid; grid-template-columns: 2fr 1fr; gap:18px; }
+    .card{ border-radius:14px; padding:14px; background:var(--glass); border:1px solid var(--stroke); }
+    .wrap{ display:flex; flex-wrap:wrap; gap:12px; }
+    .widget{ width:320px; height:240px; }
+    .widget.wide{ width:640px; }
+    .hdr{ display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;}
+    .hdr h3{ margin:0; font-size:15px; }
+    .pill{ font-size:12px; color:var(--muted); }
+    .bar{ height:10px; border-radius:999px; background: rgba(255,255,255,.14); overflow:hidden; border:1px solid rgba(255,255,255,.12); }
+    .bar > div{ width:62%; height:100%; background: linear-gradient(90deg, rgba(255,255,255,.75), rgba(255,255,255,.35)); }
+    footer{ display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .btns{ display:flex; gap:10px; }
+    button{
+      height:38px; border-radius:12px;
+      border:1px solid rgba(255,255,255,.22);
+      background: rgba(0,0,0,.35); color:var(--text);
+      padding:0 14px; font-weight:650; cursor:pointer;
+    }
+    button.secondary{ background: rgba(0,0,0,.25); font-weight:600; }
+    .icons{ display:flex; gap:10px; align-items:center; }
+    .icon-btn{ width:38px; padding:0; display:grid; place-items:center; }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <div class="content">
+      <header>
+        <div class="title">Persist Online</div>
+        <div class="version">PersistLauncher v0.0.14</div>
+      </header>
+
+      <section class="card">
+        <div class="wrap">
+          <div class="card widget wide">
+            <div class="hdr">
+              <h3>Update Status</h3>
+              <span class="pill">HTTP/2 · resume · verified</span>
+            </div>
+            <div>Updating game files…</div>
+            <div class="bar" style="margin-top:10px;"><div></div></div>
+            <div style="margin-top:10px;color:var(--muted);font-size:12px;">
+              Downloading chunks · verifying hashes · staging update
+            </div>
+          </div>
+
+          <div class="card widget">
+            <div class="hdr">
+              <h3>Latest Articles</h3>
+              <span class="pill">persist.online/blog</span>
+            </div>
+            <div style="font-weight:650;">Devlog: Combat improvements…</div>
+            <div style="color:var(--muted);font-size:12px;margin-top:6px;">2026-01-28</div>
+            <div style="font-weight:650;margin-top:10px;">Patch notes: stability fixes…</div>
+            <div style="color:var(--muted);font-size:12px;margin-top:6px;">2026-01-12</div>
+          </div>
+
+          <div class="card widget">
+            <div class="hdr">
+              <h3>Install Health</h3>
+              <span class="pill">OK</span>
+            </div>
+            <div style="font-size:13px;">
+              ✓ Current version: 0.0.14<br/>
+              ✓ Writable cache<br/>
+              ✓ Disk space: 45 GB free<br/>
+              ⚠ No staging leftovers
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="btns">
+          <button>Play</button>
+          <button class="secondary">Repair</button>
+        </div>
+
+        <div class="icons">
+          <button class="icon-btn" title="Discord">D</button>
+          <button class="icon-btn" title="X">X</button>
+          <button class="secondary">Settings</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
